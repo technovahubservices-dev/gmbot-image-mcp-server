@@ -1,0 +1,12 @@
+
+{
+  "name": "gmbot-image-mcp-server",
+  "version": "1.0.0",
+  "description": "GMBOT ChatGPT image transfer MCP server",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test imageValidation.test.js"
+  }
+}
